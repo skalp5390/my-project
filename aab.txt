@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <title> TABLE </title>
+ <style>
+		 header{
+    text-align: center;
+	padding: 20px;
+  }
+  .a{
+    font-size: 32px;
+  }
+  .b{
+   
+  }
+   nav{
+    background: #36802d;
+    padding: 15px;
+  }
+   a{
+    text-decoration: none;
+    color: white;
+    background: #234d20;
+    padding: 7px;
+    border-radius: 5px;
+  }
+   }
+  .nav{
+    background: lightgrey;
+  }
+   img{
+	float:left;
+	border-redius:100px;
+  }
+ </style>
+
+</head>
+<body>
+<header
+  <span class="a"> the life of billionaire<br></span><img src="new.PNG" height="100px" width="100px">
+  <i class="b"> helping you in growup your life</i><br><br>
+  <nav> 
+    <a href="new website.html">HOME</a> &nbsp;&nbsp;&nbsp;
+    <a href="aab.html"> Elon Musk</a> &nbsp;&nbsp;&nbsp;
+    <a href="aac.html">Mark Zuckerberg</a> &nbsp;&nbsp;&nbsp;
+    <a href="aad.html"> Jeff bezos</a>&nbsp;&nbsp;&nbsp;
+    <a href="aae.html">Larry Ellison</a>&nbsp;&nbsp;&nbsp;
+    <a href="aaa.html">how to successful in life</a>&nbsp;&nbsp;&nbsp; 
+	<a href="aaf.html"> Contact Us</a>
+  </nav>
+</header>
+</html>
+</body>
